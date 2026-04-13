@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter --version)",
+      "Read(//c/Users/bobo2/AppData/Local/Programs//**)",
+      "Read(//c/flutter/**)",
+      "Read(//c/Users/bobo2/**)",
+      "Bash(where flutter:*)",
+      "Bash(cmd.exe /c \"where flutter\")",
+      "Bash(cmd.exe /c \"flutter --version\")",
+      "Bash(cmd.exe /c \"C:\\\\flutter\\\\bin\\\\flutter.bat --version\")",
+      "Bash(flutter devices:*)"
+    ]
+  }
+}
